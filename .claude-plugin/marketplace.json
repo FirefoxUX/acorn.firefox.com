@@ -1,0 +1,20 @@
+{
+  "name": "agents",
+  "owner": {
+    "name": "Firefox"
+  },
+  "plugins": [
+    {
+      "name": "agents",
+      "source": "./",
+      "description": "",
+      "version": "1.0.0",
+      "category": "design-systems",
+      "tags": [
+        "supernova",
+        "design-system",
+        "mcp"
+      ]
+    }
+  ]
+}
